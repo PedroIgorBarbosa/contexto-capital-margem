@@ -1,6 +1,6 @@
 # Margem e classificação de produtos
 
-Ferramenta determinística do Contexto e Capital para calcular margem de contribuição, preço mínimo, preço de vitrine com reserva de desconto e CAC máximo, e classificar cada produto pelo papel dele no catálogo: KVI, loss leader (produto chamariz), basket builder, repeat driver, trade-up, core profit, halo premium, bundle com âncora real ou unclassified.
+Ferramenta determinística do [Contexto e Capital](https://contextoecapital.com) para calcular margem de contribuição, preço mínimo, preço de vitrine com reserva de desconto e CAC máximo, e classificar cada produto pelo papel dele no catálogo: KVI, loss leader (produto chamariz), basket builder, repeat driver, trade-up, core profit, halo premium, bundle com âncora real ou unclassified.
 
 A conta roda em script local, em Python puro, sem dependência externa e sem enviar dado da sua loja para serviço nenhum. A mesma entrada produz sempre a mesma saída. Claude, Codex ou qualquer outra IA entra depois, lendo a saída pronta e interpretando o resultado, sem recalcular número na mão e sem gastar token com aritmética.
 
@@ -68,3 +68,7 @@ Os testes conferem as fórmulas contra os valores do artigo do Contexto e Capita
 ## Licença
 
 MIT. Use, copie, adapte e distribua, mantendo o aviso de copyright.
+
+## Contexto e Capital
+
+Estratégia, marketing, impostos e gestão prática para quem já vende online e quer margem, caixa e crescimento sob controle: [contextoecapital.com](https://contextoecapital.com)
