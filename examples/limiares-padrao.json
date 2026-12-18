@@ -1,0 +1,19 @@
+{
+  "kvi_min_comparisons": 3,
+  "kvi_max_price_vs_market_pct": 0.05,
+  "kvi_max_margin_pct": 0.25,
+  "kvi_min_searches": 1000,
+  "loss_leader_max_margin_pct": 0.15,
+  "loss_leader_min_attach_rate": 0.25,
+  "loss_leader_min_repurchase_rate": 0.15,
+  "loss_leader_min_new_customer_share": 0.5,
+  "basket_min_attach_rate": 0.3,
+  "basket_min_margin_pct": 0.4,
+  "repeat_min_rate_90d": 0.25,
+  "repeat_max_cycle_days": 90,
+  "trade_up_min_rate": 0.15,
+  "core_min_margin_pct": 0.4,
+  "halo_min_price_multiple_of_median": 2.5,
+  "halo_min_effect_pct": 0.05,
+  "bundle_min_ticket_lift_pct": 0.2
+}

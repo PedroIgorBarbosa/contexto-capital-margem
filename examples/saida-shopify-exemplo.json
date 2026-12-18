@@ -1,0 +1,177 @@
+[
+  {
+    "sku": "EXEMPLO-ARTIGO",
+    "name": "Produto do exemplo do artigo - Único",
+    "role": "core_profit",
+    "rule": "margem_saudavel_com_contribuicao_total_relevante",
+    "evidence": {
+      "margin_pct": 0.4058,
+      "units_sold_period": 300.0,
+      "contribution_total": 14610.0,
+      "catalog_p75": 9651.2,
+      "other_candidates": []
+    },
+    "variable_cost": 71.3,
+    "contribution": 48.7,
+    "margin_pct": 0.4058,
+    "first_order_after_cac": 3.7,
+    "upsell_expected": 7.0,
+    "repurchase_expected": 8.36,
+    "contribution_90d": 64.06,
+    "result_90d": 19.06,
+    "max_cac": 64.06,
+    "min_price": 89.34,
+    "shelf_price_with_discount_reserve": 99.27,
+    "decision_hint": "manter_ou_reposicionar_pela_metrica_do_papel"
+  },
+  {
+    "sku": "KVI-001",
+    "name": "Shampoo marca conhecida - 500ml",
+    "role": "kvi",
+    "rule": "item_comparado_e_pesquisado_com_preco_alinhado",
+    "evidence": {
+      "comparison_count": 12.0,
+      "searches_period": 5200.0,
+      "price_vs_market_pct": 0.02,
+      "margin_pct": 0.1538,
+      "other_candidates": []
+    },
+    "variable_cost": 50.69,
+    "contribution": 9.21,
+    "margin_pct": 0.1538,
+    "first_order_after_cac": -25.79,
+    "upsell_expected": 3.75,
+    "repurchase_expected": 5.25,
+    "contribution_90d": 18.21,
+    "result_90d": -16.79,
+    "max_cac": 18.21,
+    "min_price": 69.19,
+    "shelf_price_with_discount_reserve": 76.88,
+    "decision_hint": "manter_ou_reposicionar_pela_metrica_do_papel"
+  },
+  {
+    "sku": "CHAMARIZ-001",
+    "name": "Kit de teste cosmético - Kit",
+    "role": "loss_leader",
+    "rule": "margem_fina_trazendo_cliente_novo_com_anexacao_ou_recompra",
+    "evidence": {
+      "margin_pct": 0.0204,
+      "new_customer_share": 0.78,
+      "attach_rate": 0.34,
+      "repurchase_rate_90d": 0.28,
+      "other_candidates": [
+        "repeat_driver"
+      ]
+    },
+    "variable_cost": 39.09,
+    "contribution": 0.81,
+    "margin_pct": 0.0204,
+    "first_order_after_cac": -17.19,
+    "upsell_expected": 3.75,
+    "repurchase_expected": 9.8,
+    "contribution_90d": 14.36,
+    "result_90d": -3.64,
+    "max_cac": 14.36,
+    "min_price": 54.68,
+    "shelf_price_with_discount_reserve": 60.75,
+    "decision_hint": "manter_ou_reposicionar_pela_metrica_do_papel"
+  },
+  {
+    "sku": "RECOMPRA-001",
+    "name": "Café especial - 250g",
+    "role": "unclassified",
+    "rule": "nenhuma_regra_de_papel_atendida",
+    "evidence": {
+      "margin_pct": 0.1373,
+      "attach_rate": 0.1,
+      "repurchase_rate_90d": 0.15,
+      "units_sold_period": 100.0
+    },
+    "variable_cost": 38.74,
+    "contribution": 6.16,
+    "margin_pct": 0.1373,
+    "first_order_after_cac": -28.84,
+    "upsell_expected": 3.75,
+    "repurchase_expected": 5.25,
+    "contribution_90d": 15.16,
+    "result_90d": -19.84,
+    "max_cac": 15.16,
+    "min_price": 53.06,
+    "shelf_price_with_discount_reserve": 58.96,
+    "decision_hint": "descartar_ou_testar_com_prazo"
+  },
+  {
+    "sku": "RECOMPRA-500",
+    "name": "Café especial - 500g",
+    "role": "repeat_driver",
+    "rule": "recompra_em_ciclo_previsivel",
+    "evidence": {
+      "repurchase_rate_90d": 0.48,
+      "repeat_cycle_days": 30.0,
+      "other_candidates": []
+    },
+    "variable_cost": 46.34,
+    "contribution": 18.56,
+    "margin_pct": 0.286,
+    "first_order_after_cac": -16.44,
+    "upsell_expected": 3.75,
+    "repurchase_expected": 16.8,
+    "contribution_90d": 39.11,
+    "result_90d": 4.11,
+    "max_cac": 39.11,
+    "min_price": 61.13,
+    "shelf_price_with_discount_reserve": 67.92,
+    "decision_hint": "manter_ou_reposicionar_pela_metrica_do_papel"
+  },
+  {
+    "sku": "LUCRO-001",
+    "name": "Sérum marca própria - 30ml",
+    "role": "core_profit",
+    "rule": "margem_saudavel_com_contribuicao_total_relevante",
+    "evidence": {
+      "margin_pct": 0.5419,
+      "units_sold_period": 800.0,
+      "contribution_total": 60648.0,
+      "catalog_p75": 9651.2,
+      "other_candidates": [
+        "repeat_driver"
+      ]
+    },
+    "variable_cost": 64.09,
+    "contribution": 75.81,
+    "margin_pct": 0.5419,
+    "first_order_after_cac": 40.81,
+    "upsell_expected": 3.75,
+    "repurchase_expected": 11.2,
+    "contribution_90d": 90.76,
+    "result_90d": 55.76,
+    "max_cac": 90.76,
+    "min_price": 74.03,
+    "shelf_price_with_discount_reserve": 82.26,
+    "decision_hint": "manter_ou_reposicionar_pela_metrica_do_papel"
+  },
+  {
+    "sku": "ZUMBI-001",
+    "name": "Capinha modelo antigo - Antigo",
+    "role": "unclassified",
+    "rule": "nenhuma_regra_de_papel_atendida",
+    "evidence": {
+      "margin_pct": -0.2505,
+      "attach_rate": 0.1,
+      "repurchase_rate_90d": 0.15,
+      "units_sold_period": 100.0
+    },
+    "variable_cost": 31.14,
+    "contribution": -6.24,
+    "margin_pct": -0.2505,
+    "first_order_after_cac": -41.24,
+    "upsell_expected": 3.75,
+    "repurchase_expected": 5.25,
+    "contribution_90d": 2.76,
+    "result_90d": -32.24,
+    "max_cac": 2.76,
+    "min_price": 45.0,
+    "shelf_price_with_discount_reserve": 50.0,
+    "decision_hint": "descartar_ou_testar_com_prazo"
+  }
+]

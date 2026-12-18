@@ -1,0 +1,9 @@
+Title,URL handle,Description,Vendor,Type,Tags,Status,SKU,Option1 name,Option1 value,Option2 name,Option2 value,Price,Compare-at price,Cost per item,Weight value (grams),Variant Inventory Qty,Product image URL,Image position
+Produto do exemplo do artigo,produto-exemplo-artigo,Exemplo fictício,Contexto e Capital,Teste,exemplo,active,EXEMPLO-ARTIGO,Tamanho,Único,,,120.00,,38.00,500,120,https://exemplo.invalid/foto.jpg,1
+Shampoo marca conhecida,shampoo-marca-conhecida,Exemplo fictício,Marca Exemplo,Beleza,cabelo,active,KVI-001,Tamanho,500ml,,,59.90,69.90,34.00,560,340,https://exemplo.invalid/shampoo.jpg,1
+,shampoo-marca-conhecida,,,,,,,,,,,,,,,https://exemplo.invalid/shampoo-2.jpg,2
+Kit de teste cosmético,kit-teste-cosmetico,Exemplo fictício,Contexto e Capital,Beleza,teste,active,CHAMARIZ-001,Tamanho,Kit,,,39.90,79.90,24.00,300,800,https://exemplo.invalid/kit.jpg,1
+Café especial,cafe-especial,Exemplo fictício,Torra Exemplo,Alimentos,cafe,active,RECOMPRA-001,Peso,250g,,,44.90,,19.00,280,210,https://exemplo.invalid/cafe.jpg,1
+,cafe-especial,,,,,,RECOMPRA-500,Peso,500g,,,64.90,,28.00,540,160,,
+Sérum marca própria,serum-marca-propria,Exemplo fictício,Contexto e Capital,Beleza,serum,active,LUCRO-001,Volume,30ml,,,139.90,,32.00,120,450,https://exemplo.invalid/serum.jpg,1
+Capinha modelo antigo,capinha-modelo-antigo,Exemplo fictício,Genérica,Acessórios,capinha,draft,ZUMBI-001,Modelo,Antigo,,,24.90,49.90,14.00,40,95,https://exemplo.invalid/capinha.jpg,1
