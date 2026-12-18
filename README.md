@@ -71,4 +71,4 @@ MIT. Use, copie, adapte e distribua, mantendo o aviso de copyright.
 
 ## Contexto e Capital
 
-Estratégia, marketing, impostos e gestão prática para quem já vende online e quer margem, caixa e crescimento sob controle: [contextoecapital.com](https://contextoecapital.com)
+Estratégia, marketing, impostos e gestão prática para quem já vende online e quer margem, caixa e crescimento sob controle: [contextoecapital.com](https://contextoecapital.com). A conta completa por trás desta ferramenta está no artigo [Como não cagar com a margem da sua loja online](https://contextoecapital.com/como-nao-cagar-margem-loja-online/).
